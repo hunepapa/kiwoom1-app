@@ -1,0 +1,17 @@
+{
+  "name": "kiwoom-theme-standalone",
+  "version": "1.0.0",
+  "description": "PC 서버 없이 스마트폰에서 단독 실행되는 키움증권 REST API 테마·수급 앱",
+  "private": true,
+  "scripts": {
+    "cap:init": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "appId": "com.kiwoom.themedashboard",
+  "appName": "키움테마수급",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
